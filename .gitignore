@@ -1,0 +1,25 @@
+# Runtime data. Created by the server when it runs. Do not commit snapshots,
+# tickets, feeds, or logs — they can contain a live account.
+tickets.json
+desk_tickets.json
+desk_state.json
+mcp_account.json
+activity_log.json
+flow_history.json
+x_feed.json
+catalysts.json
+webhook.json
+paper_training/
+
+# Logs and editor leftovers
+*.log
+server.log
+*.tmp
+*.bak
+*.bak*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
